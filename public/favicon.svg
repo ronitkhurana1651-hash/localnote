@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Warm dark ink rounded square -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#1c1917"/>
+  <!-- Folded-page ribbon: horizontal leg of the L (subtle warm paper fold tone) -->
+  <path d="M16 38 H45 A3 3 0 0 1 48 41 V48 A3 3 0 0 1 45 51 H19 A3 3 0 0 1 16 48 Z" fill="#e2ddd8"/>
+  <!-- Folded-page ribbon: upright leg forming an abstract L with 45-degree fold crease (warm paper) -->
+  <path d="M16 16 A3 3 0 0 1 19 13 H26 A3 3 0 0 1 29 16 V51 L16 38 Z" fill="#f5f3ef"/>
+  <!-- Small amber bookmark tab -->
+  <path d="M19.5 11 H25.5 V22.5 L22.5 19.5 L19.5 22.5 Z" fill="#fbbf24"/>
+</svg>
